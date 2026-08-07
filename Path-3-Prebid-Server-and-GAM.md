@@ -46,28 +46,26 @@ adContainer.addView(adView)
 adView.loadAd()
 ```
 
-## Request an interstitial ad
+## How the GAM passback works
 
-Interstitials follow the same pattern with `GamInterstitialEventHandler` and `InterstitialAdUnit`:
+`loadAd()` sets off a chain that spans the SDK, the GMA SDK, and GAM itself:
 
-```kotlin
-import com.life360.ads.eventhandlers.GamInterstitialEventHandler
-import com.life360.ads.api.rendering.InterstitialAdUnit
+1. The SDK requests bids from Life360 and Prebid Server, and compares them to pick a winner.
+2. The `GamBannerEventHandler` adds the winning bid's targeting keywords to the GMA SDK's ad request.
+3. The GMA SDK calls GAM, which makes the ad decision.
+4. If GAM selects its own line item, GAM renders it directly and the flow ends there.
+5. If GAM instead selects the 3rd-party HTML passback creative carrying the SDK's targeting keywords:
+    1. The GMA SDK writes that creative's HTML into a `WebView`, which loads `google_mobile_app_ads.js`.
+    2. That script fires a GAM app event named `PrebidAppEvent`.
+    3. `GamBannerEventHandler` receives the app event and hands rendering back to the SDK:
+        1. The SDK fires the win event for whichever demand source won — for a Prebid Server win, this includes the OpenRTB `burl`/`nurl` billing and notice URLs.
+        2. The SDK writes the creative into an iframe inside its own internal `WebView`, replacing the GMA SDK's `WebView` in place.
+        3. Inside that `WebView`, the SDK injects `mraid.js` so the creative can listen for MRAID events (resize, expand, etc.), and sends the creative a `"viewable"` state change, which may trigger the creative's own impression tracking.
 
-val eventHandler = GamInterstitialEventHandler(this, "/YOUR/GAM_AD_UNIT_ID")
+> [!NOTE]
+> This applies whether the SDK's winning bid came from Life360 or from a Prebid Server demand partner — GAM only ever sees one passback creative representing whichever bid won the internal auction.
 
-val interstitial = InterstitialAdUnit(this, "YOUR_CONFIG_ID", eventHandler)
-interstitial.setInterstitialAdUnitListener(object : InterstitialAdUnitListener {
-    override fun onAdLoaded(interstitialAdUnit: InterstitialAdUnit) {
-        interstitialAdUnit.show()
-    }
-    override fun onAdDisplayed(interstitialAdUnit: InterstitialAdUnit) {}
-    override fun onAdFailed(interstitialAdUnit: InterstitialAdUnit, exception: AdException) {}
-    override fun onAdClicked(interstitialAdUnit: InterstitialAdUnit) {}
-    override fun onAdClosed(interstitialAdUnit: InterstitialAdUnit) {}
-})
-interstitial.loadAd()
-```
+For the full technical breakdown (including non-banner formats), see the upstream [Prebid Mobile Android GAM rendering guide](https://docs.prebid.org/prebid-mobile/modules/rendering/android-sdk-integration-gam.html).
 
 ---
 Next: [Switching Paths at Runtime](Switching-Paths-at-Runtime)

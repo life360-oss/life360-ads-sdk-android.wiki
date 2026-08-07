@@ -4,7 +4,7 @@
 
 ## Install the GAM event handlers
 
-In addition to `com.life360:life360-ads-sdk`, add the `com.life360:life360-ads-gam-event-handlers` module and the Google Mobile Ads SDK (see [Installation](Installation)).
+In addition to `com.life360:life360-ads-sdk`, add the `com.life360:life360-ads-gam-event-handlers` module and the [Google Mobile Ads SDK](https://developers.google.com/admob/android/quick-start) (see [Installation](Installation)).
 
 ## Initialize the SDK
 

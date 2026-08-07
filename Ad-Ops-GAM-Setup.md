@@ -1,4 +1,4 @@
-# Ad Ops: GAM Line Item Setup
+# GAM Line Item Setup
 
 This page is for ad ops teams configuring Google Ad Manager to work with [Path 3 — Prebid Server + Google Ad Manager](Path-3-Prebid-Server-and-GAM). It covers the GAM-side setup: orders/line items and the passback creative that makes the [GAM passback flow](Path-3-Prebid-Server-and-GAM#how-the-gam-passback-works) work. It's based on Prebid's own [Mobile GAM Setup for Header Bidding](https://docs.prebid.org/adops/mobile-rendering-gam-line-item-setup.html) guide — this page covers the banner (3rd-party HTML) case only.
 

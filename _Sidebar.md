@@ -1,14 +1,15 @@
-**Life360 Ads SDK**
+**[Home](Home)**
 
-[Home](Home)
-
-[Installation](Installation)
+**Getting Started**
+- [Installation](Installation)
 
 **Integration Paths**
-- [1. Life360 Only](Path-1-Life360-Only)
-- [2. Prebid Server](Path-2-Prebid-Server)
-- [3. Prebid Server + GAM](Path-3-Prebid-Server-and-GAM)
+- [Path 1 – Life360 Only](Path-1-Life360-Only)
+- [Path 2 – Prebid Server](Path-2-Prebid-Server)
+- [Path 3 – Prebid Server + GAM](Path-3-Prebid-Server-and-GAM)
+- [Switching Paths at Runtime](Switching-Paths-at-Runtime)
 
-[Global Configuration](Global-Configuration)
-
-[Class Reference](Class-Reference)
+**Reference**
+- [Other Ad Formats](Other-Ad-Formats)
+- [Life360-Specific Features](Life360-Specific-Features)
+- [FAQ](FAQ)

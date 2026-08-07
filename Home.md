@@ -2,6 +2,27 @@ Welcome to the life360-ads-sdk-android wiki!
 
 The Life360 Ads SDK is a mobile ads framework used to inject demand from Life360, Prebid and GAM. It can be used as a stand-alone integration, or it can be paired with Prebid Server and/or GAM, as needed. 
 
+## Documentation
+
+- [Installation](Installation)
+- [Path 1 — Life360 Only](Path-1-Life360-Only) (no Prebid Server)
+- [Path 2 — Prebid Server](Path-2-Prebid-Server) (no ad server)
+- [Path 3 — Prebid Server + GAM](Path-3-Prebid-Server-and-GAM) (EventHandlers)
+- [Global Configuration Reference](Global-Configuration)
+- [Class Reference](Class-Reference)
+
+## Integration Paths
+
+This SDK supports three ways to request and render ads. Pick the one that matches how your app serves ads today:
+
+| Path | Prebid Server | Ad server | Use when&hellip; |
+|---|---|---|---|
+| [1. Life360 Only](Path-1-Life360-Only) | Off | None | You have no Prebid Server and want Life360 demand requested and rendered directly by the SDK. |
+| [2. Prebid Server](Path-2-Prebid-Server) | On | None | You want Prebid Server's header-bidding auction (plus Life360 as an extra demand source), and the SDK's own rendering engine — without routing through an ad server like GAM. |
+| [3. Prebid Server + GAM](Path-3-Prebid-Server-and-GAM) | On | Google Ad Manager | You use GAM as your ad server and want Life360/Prebid demand competing for the same ad slots. |
+
+Because Life360 demand is built into the SDK's core ad-request pipeline, every integration path above requests a bid from the Life360 ad server automatically — the only choice you make is whether a Prebid Server auction and/or an ad server also participate. See [Installation](Installation) to add the SDK, then follow the path that matches your setup.
+
 ## Features
 **Life360 Ad Request Pipeline**
 An additional bid request is sent to Life360 ad server as a demand source competing alongside Prebid Server. The SDK compares all bids and sends the winning bid to GAM.

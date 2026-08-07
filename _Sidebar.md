@@ -12,4 +12,5 @@
 **Reference**
 - [Other Ad Formats](Other-Ad-Formats)
 - [Life360-Specific Features](Life360-Specific-Features)
+- [Ad Ops: GAM Setup](Ad-Ops-GAM-Setup)
 - [FAQ](FAQ)

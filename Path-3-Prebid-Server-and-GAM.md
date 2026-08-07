@@ -67,5 +67,7 @@ adView.loadAd()
 
 For the full technical breakdown (including non-banner formats), see the upstream [Prebid Mobile Android GAM rendering guide](https://docs.prebid.org/prebid-mobile/modules/rendering/android-sdk-integration-gam.html).
 
+On the ad ops side, GAM needs a line item with a passback creative that triggers this flow — see [Ad Ops: GAM Line Item Setup](Ad-Ops-GAM-Setup) for how to configure it.
+
 ---
 Next: [Switching Paths at Runtime](Switching-Paths-at-Runtime)

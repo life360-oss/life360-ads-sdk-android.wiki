@@ -11,6 +11,6 @@
 
 **Reference**
 - [Other Ad Formats](Other-Ad-Formats)
-- [Distinguishing a Life360 Ad Win](Distinguishing a Life360 win)
+- [Distinguishing a Life360 Ad Win](Distinguishing-a-Life360-win)
 - [Ad Ops: GAM Setup](Ad-Ops-GAM-Setup)
 - [FAQ](FAQ)

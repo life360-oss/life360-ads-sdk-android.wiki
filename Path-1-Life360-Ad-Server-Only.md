@@ -1,4 +1,3 @@
-# Path 1 — Life360 Only
 
 > **No Prebid Server.** The SDK requests a bid from Life360 only and renders it directly — no header-bidding auction, no ad server round trip.
 

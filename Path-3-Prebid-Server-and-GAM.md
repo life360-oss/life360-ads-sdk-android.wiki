@@ -1,4 +1,3 @@
-# Path 3 — Prebid Server + Google Ad Manager
 
 > **Life360 + Prebid Server compete for your existing GAM ad slots.** The SDK sets GAM targeting for the winning bid; GAM makes the final call and the SDK takes over rendering if a Prebid/Life360 bid wins.
 

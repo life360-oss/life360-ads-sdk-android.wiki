@@ -5,8 +5,8 @@
 
 **Integration Paths**
 - [Path 1 – Life360 Server Only](Path-1-‐-Life360-Ad-Server-Only)
-- [Path 2 – Prebid Server](Path-2-Prebid-Server)
-- [Path 3 – Prebid Server + GAM](Path-3-Prebid-Server-and-GAM)
+- [Path 2 – Prebid Server](Path-2-‐-Prebid-Server)
+- [Path 3 – Prebid Server + GAM](Path-3-‐-Prebid-Server-and-GAM)
 - [Switching Paths at Runtime](Switching-Paths-at-Runtime)
 
 **Reference**

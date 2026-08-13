@@ -1,5 +1,5 @@
 
-## Distinguishing a Life360 win
+## Life360BannerViewListener
 
 The when an ad from Life360 wins a bid, rendering rules are applied to make the ad expand to fit its container, helping the ad look more native to your app. In order to be notified of when this occurs, implement `Life360BannerViewListener` instead of prebid's `BannerViewListener`. This will give you a Life360-specific load callback, useful when your app needs to treat a Life360 win differently from a regular display win:
 

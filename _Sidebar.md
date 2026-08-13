@@ -4,7 +4,7 @@
 - [Installation](Installation)
 
 **Integration Paths**
-- [Path 1 – Life360 Server Only](Path-1----Life360-Only)
+- [Path 1 – Life360 Server Only](path-1---life360-only)
 - [Path 2 – Prebid Server](Path-2-Prebid-Server)
 - [Path 3 – Prebid Server + GAM](Path-3-Prebid-Server-and-GAM)
 - [Switching Paths at Runtime](Switching-Paths-at-Runtime)

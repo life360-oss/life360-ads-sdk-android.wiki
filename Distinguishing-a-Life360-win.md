@@ -8,8 +8,8 @@ The when an ad from Life360 wins a bid, rendering rules are applied to make the 
 `PrebidMobile/PrebidMobile-core/src/main/java/org/prebid/mobile/api/rendering/listeners/Life360BannerViewListener.java`
 
 ```kotlin
-class MyActivity : AppCompatActivity(), NativoBannerViewListener {
-    override fun onNativoAdLoaded(bannerView: BannerView) {
+class MyActivity : AppCompatActivity(), Life360BannerViewListener {
+    override fun onLife360AdLoaded(bannerView: BannerView) {
         // Fires instead of onAdLoaded(bannerView) for a Life360 win.
     }
     // ...plus the standard BannerViewListener methods.

@@ -1,4 +1,3 @@
-# Path 2 — Prebid Server
 
 > **Prebid Server's header-bidding auction, rendered by the SDK.** Life360 and your configured demand partners compete; the SDK renders the winner itself with no ad server involved.
 

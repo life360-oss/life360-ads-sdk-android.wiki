@@ -16,7 +16,7 @@ Rendering support for all unique Life360 ad formats.
 The rendering plugin handles dynamic expansion of ad creatives to full width/height using constraint-based layout, ensuring correct display across varying screen sizes.
 
 **Geo/Location Data with Life360**
-When a developer sets shareGeoLocationWithNativo to true and the user grants location permission, the SDK conditionally appends ORTB geo parameters to the Life360 bid request.
+When a developer sets shareGeoLocationWithLife360 to true and the user grants location permission, the SDK conditionally appends ORTB geo parameters to the Life360 bid request.
 
 **GAM Click Attribution for 3rd party ads (Life360 & Prebid)**
 When using GAM as the ad server, clicks within a Life360 or Prebid ad are tracked back into the GAM platform, ensuring accurate click attribution and reporting.
@@ -24,7 +24,7 @@ When using GAM as the ad server, clicks within a Life360 or Prebid ad are tracke
 ## Improvements & Bug Fixes
 Relative to upstream Prebid Mobile, this SDK includes the following fixes and improvements:
 
-* **Viewability Tracking** — Scroll-based viewability tracking replacing the upstream poll-based approach, for more accurate measurement
+* **Viewability Tracking** — Scroll-based viewability tracking replacing the poll-based approach, for more accurate measurement
 * **MRAID Expand** — Improved MRAID expand support with better animations and no glitching
 * **iframe Handling** — Within expanded ad content, fix to allow iframes to load
 * **Ad Refresh Handling** — Fix for ad refresh lifecycle management

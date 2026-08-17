@@ -33,6 +33,8 @@ Relative to upstream Prebid Mobile, this SDK includes the following fixes and im
 * **GAM Event Handlers** — Click and impression callbacks for GAM-rendered ads
 
 ## Ad Request Flow
+<img src="https://raw.githubusercontent.com/life360-oss/life360-ads-sdk-android/ce66ced1810925f5c5e3e2cb7d24ed66503a428c/images/Life360xPrebid.webp)" width="700" alt="Life360 Ads SDK Request Flow">
+
 The SDK orchestrates the following 9-step flow for each ad request:
 
 1. SDK sends a bid request to the Life360 ad server

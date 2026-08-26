@@ -53,8 +53,5 @@ class MyActivity : AppCompatActivity(), BannerViewListener {
 }
 ```
 
-> [!NOTE]
-> **Distinguishing a Life360 win.** Implement `Life360BannerViewListener` (which extends `BannerViewListener`) instead, if you want a separate callback fired specifically for Life360-rendered creatives — see [Life360-Specific Features](Life360-Specific-Features).
-
 ---
 Next: [Path 2 — Prebid Server](Path-2-Prebid-Server)

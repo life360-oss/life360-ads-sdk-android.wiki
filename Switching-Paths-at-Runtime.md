@@ -1,22 +1,25 @@
 # Switching Paths at Runtime
 
-The SDK supports toggling Prebid Server demand on and off within a single app session by calling `Life360Ads.initializeWithoutPrebid()` and `PrebidMobile.initializeSdk(...)` at different points in time.
+The SDK supports toggling Prebid Server demand off within a single BannerView instance by setting `BannerView.prebidServerEnabled` to false.
 
-> [!WARNING]
-> **The flag is captured per ad unit, not read live.** Each `BannerView` / `InterstitialAdUnit` captures `Life360Ads.isPrebidServerEnabled` at the moment it is *constructed* (via its `AdUnitConfiguration`), and keeps that behavior for its entire lifetime — including auto-refresh. Re-initializing later only changes the behavior of ad units you create *after* that call; existing ad units keep running with whichever mode they were created under.
+```
+// Initialize Prebid as normal
+PrebidMobile.initializeSdk(applicationContext, serverURL)
 
-```kotlin
+// Create your banner view and update the config
+val life360OnlyBanner = BannerView(this, configId, adSize)
+life360OnlyBanner.prebidServerEnabled = false
+```
+
+### Disable Prebid Globally
+If you wish to simply use the Life360 Ads SDK without Prebid entirely, you can use the Life360 init method `Life360Ads.initializeWithoutPrebid()`. Each new BannerView created after this point will set prebidServerEnabled to false for its lifetime.
+
+```
 // Start Life360-only...
 Life360Ads.initializeWithoutPrebid(applicationContext)
 
 // This ad unit is Life360-only for its entire lifetime.
 val firstBanner = BannerView(this, configId, adSize)
-
-// ...then add Prebid Server demand for anything created from here on:
-PrebidMobile.initializeSdk(applicationContext, serverURL)
-
-// This ad unit requests Life360 + Prebid Server demand.
-val secondBanner = BannerView(this, configId, adSize)
 ```
 
 ---

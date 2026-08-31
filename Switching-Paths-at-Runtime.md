@@ -12,7 +12,7 @@ life360OnlyBanner.prebidServerEnabled = false
 ```
 
 ### Disable Prebid Globally
-If you wish to simply use the Life360 Ads SDK without Prebid entirely, you can use the Life360 init method `Life360Ads.initializeWithoutPrebid()`. Each new BannerView created after this point will set prebidServerEnabled to false for its lifetime.
+If you wish to simply use the Life360 Ads SDK without Prebid entirely, you can use the Life360 init method `Life360Ads.initializeWithoutPrebid()`. Each new BannerView created after this point will set `prebidServerEnabled` to false for its lifetime.
 
 ```
 // Start Life360-only...

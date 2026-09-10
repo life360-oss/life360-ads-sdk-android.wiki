@@ -33,7 +33,8 @@ repositories {
 
 ```groovy
 dependencies {
-    implementation("com.life360:life360-ads-sdk:1.3.0")
+    // Use the latest version from Maven Central: https://central.sonatype.com/artifact/com.life360/life360-ads-sdk
+    implementation("com.life360:life360-ads-sdk:<latest_version>")
 }
 ```
 
@@ -41,9 +42,9 @@ dependencies {
 
 ```groovy
 dependencies {
-    implementation("com.life360:life360-ads-sdk:1.3.0")
-    implementation("com.life360:life360-ads-gam-event-handlers:1.3.0")
-    implementation("com.google.android.gms:play-services-ads:<latest>")
+    implementation("com.life360:life360-ads-sdk:<latest_version>")
+    implementation("com.life360:life360-ads-gam-event-handlers:<latest_version>")
+    implementation("com.google.android.gms:play-services-ads:<latest_version>")
 }
 ```
 
